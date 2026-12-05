@@ -1,0 +1,102 @@
+# 📡 Signals → https://194-242-56-10.sslip.io/m/gh
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+build/
+develop-eggs/
+/dist/
+frontend/dist/
+node_modules/
+**/node_modules/
+!web/dist/
+!web/dist/**
+# 前端构建同步的临时目录（vite 插件先写这里再整体换名）
+web/.dist-tmp/
+# PWA 开发模式产物目录（vite-plugin-pwa devOptions.enabled=true 时产出）
+frontend/dev-dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# Virtual environments
+venv/
+ENV/
+env/
+.venv/
+
+# Caches and logs
+*.log
+data/snapshot_cache.json
+data/stock_data/charts/*.png
+data/stock_data/daily_pipeline_report.json
+
+# IDE & OS
+.idea/
+.vscode/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+*.bak
+
+# 结算/优化前的临时备份快照
+scratch/*_backup_*/
+
+# 每日消息面归档(运行数据, 不入库)
+data/news/
+
+# LLM 推演归档 + 本地密钥配置(绝不入库)
+data/llm/
+config/llm.local.json
+
+scratch/decompiled_*/
+scratch/decryptor/
+scratch/resources/
+
+
+
+# 逆向挖掘产物(同花顺客户端协议/解密字符串) — 绝不入库
+scratch/decrypted_strings.txt
+scratch/v2_requests.txt
+scratch/v3_requests.txt
+scratch/decompiled_strings.txt
+scratch/*_requests.txt
+
+# Python 编译缓存(全目录覆盖)
+**/__pycache__/
+*.pyc
+*.pyo
+
+# 同花顺客户端逆向/反射/Socket协议探测 (第三方商业软件逆向产物)
+scratch/dump_protocols.py
+scratch/parse_protocols.py
+scratch/inspect_ths.py
+scratch/inspect_reflection.py
+scratch/reflect.ps1
+scratch/run_reflect.ps1
+scratch/test_ths_socket.py
+scratch/test_ths_datafeed.py
+scratch/decrypted_strings.txt
+
+# UI 备份快照(大文件, 非源码)
+scratch/index_backup*.html
+
+# 本地 Agent/工具工作目录(不入库)
+.office-claw/
+.team/
+.workbuddy-ai/
+scratch/
